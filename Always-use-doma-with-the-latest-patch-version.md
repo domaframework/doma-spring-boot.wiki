@@ -1,5 +1,3 @@
-# Always use Doma with latest patch version
-
 If you always want to use Doma with latest patch version while explicitly indicating major version and minor version, write dependency following:
 
 ```xml
