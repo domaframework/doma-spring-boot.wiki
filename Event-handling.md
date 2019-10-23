@@ -19,4 +19,4 @@ public class MessageHandler {
 
 See the following link to see what annotations are available.
 
-- [org.seasar.doma.boot.event package](https://github.com/domaframework/doma-spring-boot/tree/master/doma-spring-boot-core/src/main/java/org/seasar/doma/boot/event)
+- [org.seasar.doma.boot.event package](https://javadoc.io/static/org.seasar.doma.boot/doma-spring-boot-core/1.2.1/org/seasar/doma/boot/event/package-summary.html)
