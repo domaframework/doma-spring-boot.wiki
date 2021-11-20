@@ -12,7 +12,7 @@ If you don't added a Doma dependency to pom.xml explicitly, please add a new dep
     <groupId>org.seasar.doma</groupId>
     <artifactId>doma-processor</artifactId>
     <version>2.30.0</version>
-    <scope>provided</scope>
+    <optional>true</optional>
 </dependency>
 ```
 
