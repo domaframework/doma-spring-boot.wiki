@@ -8,7 +8,7 @@ doma-spring-boot document.
 
 ## Tips
 
-- [Always use doma with the latest patch version](./Always-use-doma-with-the-latest-patch-version)
+- [How to always use doma with the latest patch version](./How-to-always-use-doma-with-the-latest-patch-version)
 - [doma-spring-boot 1.3.0 Migration Guide](./doma-spring-boot-1.3.0-Migration-Guide)
 
 ## Javadoc
