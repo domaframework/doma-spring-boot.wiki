@@ -10,10 +10,10 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class MessageHandler {
-	@HandlePreInsert
-	public void preInsert(Message message) {
-		message.createdAt = LocalDate.now();
-	}
+    @HandlePreInsert
+    public void preInsert(Message message) {
+        message.createdAt = LocalDate.now();
+    }
 }
 ```
 
