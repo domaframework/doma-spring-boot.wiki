@@ -2,7 +2,7 @@ doma-spring-boot document.
 
 ## Feature
 
-- [WIP]Configuration
+- [Configuration](./Configuration)
 - [WIP]Container managed DAO
 - [Event handling](./Event-handling)
 
