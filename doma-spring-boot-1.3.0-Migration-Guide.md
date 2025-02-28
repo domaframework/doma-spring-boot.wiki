@@ -1,9 +1,9 @@
-## Overview
+# Overview
 
 doma-spring-boot changed its dependencies in 1.3.0 because [Doma's artifacts were split in two](https://github.com/domaframework/doma/wiki/Migration-Guide-for-Doma-2.30.0).
 Therefore, when you upgrade doma-spring-boot to 1.3.0, you need to change pom.xml.
 
-## How to change pom.xml
+# How to change pom.xml
 
 If you don't added a Doma dependency to pom.xml explicitly, please add a new dependency for the doma-processor as follows.
 
