@@ -1,4 +1,4 @@
-# Doma Properties
+# Properties
 
 |Name|Description|Default Value|
 |---|---|---|
