@@ -6,7 +6,7 @@
 |`doma.data-source-name`|Datasource name.|`org.seasar.doma.jdbc.Config`|
 |`doma.dialect`|Dialect of database used by Doma.||
 |`doma.exception-sql-log-type`|Type of SQL log in the exception.|`NONE`|
-|`doma.exception-translation-enabled`|Whether convert `org.seasar.doma.jdbc.JdbcException` into o`rg.springframework.dao.DataAccessException`.|`true`|
+|`doma.exception-translation-enabled`|Whether convert `org.seasar.doma.jdbc.JdbcException` into `org.springframework.dao.DataAccessException`.|`true`|
 |`doma.fetch-size`|Hint to the number of rows that should be fetched. Ignored unless this value is greater than 0.|`0`|
 |`doma.jdbc-logger`|Type of `org.seasar.doma.jdbc.JdbcLogger`.|`JUL`|
 |`doma.max-rows`|Limit for the maximum number of rows. Ignored unless this value is greater than 0.|`0`|
