@@ -13,3 +13,7 @@
 |`doma.naming`|Type of `org.seasar.doma.jdbc.Naming`.|`DEFAULT`|
 |`doma.query-timeout`|Number of seconds the driver will wait for a `Statement` object to execute. Ignored unless this value is greater than 0.|`0`|
 |`doma.sql-file-repository`|Type of `org.seasar.doma.jdbc.SqlFileRepository`.|`GREEDY_CACHE`|
+|`doma.sql-builder-settings.should-remove-blank-lines`|Whether the blank lines should be removed.|`false`|
+|`doma.sql-builder-settings.should-require-in-list-padding`|Whether padding is required for elements in an "IN" list in SQL queries.|`false`|
+|`doma.throw-exception-if-duplicate-column`|Whether to throw an exception when duplicate columns are detected.|`false`|
+|`doma.statistic-manager.enabled`|If set to `true`, constructs a `DefaultStatisticManager` with enabled set to `true`.|`false`|
