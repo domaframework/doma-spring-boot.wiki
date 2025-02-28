@@ -17,6 +17,11 @@ public class MessageHandler {
 }
 ```
 
-See the following link to see what annotations are available.
+The available annotations are as follows. You can probably infer the callback timing from the annotation names.
 
-- [org.seasar.doma.boot.event.annotation package](https://javadoc.io/static/org.seasar.doma.boot/doma-spring-boot-core/1.2.1/org/seasar/doma/boot/event/annotation/package-summary.html)
+- `HandlePostDelete`
+- `HandlePostInsert`
+- `HandlePostUpdate`
+- `HandlePreDelete`
+- `HandlePreInsert`
+- `HandlePreUpdate`
