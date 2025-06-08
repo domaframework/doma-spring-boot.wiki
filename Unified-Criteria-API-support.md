@@ -31,6 +31,29 @@ public interface PropertyMetamodelResolver {
 }
 ```
 
+# Auto-Configuration
+
+The Unified Criteria API support is automatically configured when the following classes are present on the classpath:
+
+- `org.seasar.doma.jdbc.criteria.Entityql`
+- `org.seasar.doma.jdbc.criteria.NativeSql`
+
+The auto-configuration provides:
+
+```java
+@Bean
+@ConditionalOnMissingBean(Entityql.class)
+public Entityql entityql(Config config) {
+    return new Entityql(config);
+}
+
+@Bean
+@ConditionalOnMissingBean(NativeSql.class)  
+public NativeSql nativeSql(Config config) {
+    return new NativeSql(config);
+}
+```
+
 # Usage Examples
 
 ## Basic Usage with Entity Metamodel
