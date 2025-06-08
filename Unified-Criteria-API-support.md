@@ -1,8 +1,6 @@
-# Unified Criteria API Support
-
 This document describes the support for the Unified Criteria API in doma-spring-boot, which provides seamless integration between Spring Data's `Pageable` interface and Doma's Criteria API.
 
-## Overview
+# Overview
 
 The Unified Criteria API support bridges the gap between Spring Data pagination (`Pageable`) and Doma's Criteria API, allowing you to:
 
@@ -10,19 +8,19 @@ The Unified Criteria API support bridges the gap between Spring Data pagination 
 - Transform Spring Data's `Sort` information into Doma's `orderBy()` clauses
 - Handle property name mapping between Spring Data and Doma entity metamodels
 
-## Core Components
+# Core Components
 
-### UnifiedCriteriaPageable
+## UnifiedCriteriaPageable
 
 The `UnifiedCriteriaPageable` class is the main adapter that converts `Pageable` objects into Doma Criteria API specifications.
 
-#### Key Methods
+### Key Methods
 
 - `offset()` - Converts `Pageable` page information to offset value
 - `limit()` - Converts `Pageable` page size to limit value  
 - `orderBy()` - Creates ordering consumer based on sort specifications
 
-### PropertyMetamodelResolver
+## PropertyMetamodelResolver
 
 A functional interface that maps property names to Doma's `PropertyMetamodel` instances:
 
@@ -33,9 +31,9 @@ public interface PropertyMetamodelResolver {
 }
 ```
 
-## Usage Examples
+# Usage Examples
 
-### Basic Usage with Entity Metamodel
+## Basic Usage with Entity Metamodel
 
 The simplest way to use `UnifiedCriteriaPageable` is with an entity metamodel:
 
@@ -59,7 +57,7 @@ public class MessageController {
 }
 ```
 
-### Custom Property Mapping 
+## Custom Property Mapping 
 
 For more control over property name resolution:
 
@@ -84,7 +82,7 @@ public List<Message> list(Pageable pageable) {
 }
 ```
 
-### With Default Ordering
+## With Default Ordering
 
 Specify a default ordering when no sort is provided:
 
@@ -104,7 +102,7 @@ public List<Message> list(Pageable pageable) {
 }
 ```
 
-### Handling Missing Properties
+## Handling Missing Properties
 
 Handle cases where sort properties don't exist in the entity:
 
@@ -128,7 +126,7 @@ public List<Message> list(Pageable pageable) {
 }
 ```
 
-### Complete Pagination Example
+## Complete Pagination Example
 
 For full pagination support with total count:
 
@@ -154,9 +152,9 @@ public Page<Message> getPage(Pageable pageable) {
 }
 ```
 
-## Configuration Options
+# Configuration Options
 
-### SortConfig
+## SortConfig
 
 For advanced configurations, use `SortConfig`:
 
