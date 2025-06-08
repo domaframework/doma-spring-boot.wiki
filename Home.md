@@ -3,6 +3,7 @@
 - [Configuration](./Configuration)
 - [Container managed DAO](./Container-managed-DAO)
 - [Event handling](./Event-handling)
+- [Unified Criteria API support](./Unified-Criteria-API-support)
 
 # Tips
 
